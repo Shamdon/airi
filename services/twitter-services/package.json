@@ -18,7 +18,7 @@
     "@moeru/std": "catalog:",
     "@proj-airi/server-sdk": "^0.7.2-beta.2",
     "dotenv": "^17.2.3",
-    "h3": "^1.15.4",
+    "h3": "^1.15.6",
     "listhen": "^1.9.0",
     "ofetch": "^1.4.1",
     "playwright": "^1.55.1",
