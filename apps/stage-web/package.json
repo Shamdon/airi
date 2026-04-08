@@ -60,7 +60,7 @@
     "dompurify": "^3.2.7",
     "driver.js": "^1.3.6",
     "drizzle-kit": "^0.31.5",
-    "drizzle-orm": "^0.44.6",
+    "drizzle-orm": "^0.45.2",
     "gpuu": "^1.0.5",
     "html2canvas": "^1.4.1",
     "jszip": "^3.10.1",
