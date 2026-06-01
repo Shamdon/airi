@@ -70,7 +70,7 @@
     "unplugin-vue": "^7.0.1",
     "vite": "^7.1.9",
     "vite-plugin-inspect": "^11.3.3",
-    "vitest": "^3.2.4",
+    "vitest": "^4.1.0",
     "yaml": "^2.8.1"
   },
   "workspaces": [
